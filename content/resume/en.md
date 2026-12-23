@@ -26,7 +26,7 @@ I graduated from National Chengchi University with a double major in Advertising
 
 Over nearly three years at Cathay United Bank, I worked on the CUBE online banking platform and led the fund and foreign currency modules, serving more than 3.4 million visits per month. In a highly regulated environment with strict quality requirements, I grew from implementing requirements to evaluating feasibility with product managers from a frontend perspective and driving projects to delivery.
 
-In 2026, I joined Futago Talents, a hospital-funded startup, and was assigned to the AI Center at Chung Shan Medical University Hospital as Frontend Tech Lead and TPM. I translate requirements between clinicians, data analysts, and engineers, and brought an AI voice-based endoscopy reporting system to production within one month of receiving the requirements. I also re-scoped delayed features and delivered two major features to acceptance within two weeks. With AI-assisted development, I also work on backend APIs and service deployment on Kubernetes, extending toward full-stack.
+In 2026, I joined Futago Talents, a hospital-funded startup, and was assigned to the AI Center at Chung Shan Medical University Hospital as Frontend Tech Lead. I translate requirements between clinicians, data analysts, and engineers, and brought an AI voice-based endoscopy reporting system to production within one month of receiving the requirements. I also re-scoped delayed features and delivered two major features to acceptance within two weeks. With AI-assisted development, I also work on backend APIs and service deployment on K8s, extending toward full-stack.
 
 Beyond feature delivery, I have kept deepening how I apply AI: from using it to speed up my own development, to bringing it into a single part of the team's workflow at Cathay (for example, an n8n-based knowledge base), to building the team's AI development infrastructure at Chung Shan, turning AI from a personal tool into the way the whole team works.
 
@@ -40,20 +40,20 @@ Looking back on my path from a cross-disciplinary background to tech lead, I bel
 
 ## Experience {#experience}
 
-### Frontend Tech Lead / TPM｜AI Center, Chung Shan Medical University Hospital {#csmuh}
+### Frontend Tech Lead｜AI Center, Chung Shan Medical University Hospital {#csmuh}
 
 - Location：Taichung
 - Note：Employed by Futago Talents, a hospital-backed startup
-- Timeline：CSMUH AI Center｜Frontend Tech Lead / TPM
+- Timeline：CSMUH AI Center｜Frontend Tech Lead
 - Tags：Vue 3, Nuxt, TypeScript, Web Components, Storybook, AI Agent, Medical AI
 
 #### Highlights {#items}
 
-- TPM for the NTUH Beihu Branch endoscopy AI voice-to-record system: turned clinical needs into specs and tasks with clinicians, data analysts and engineers; live within one month of intake, report time −60%, about 20% of physicians' day saved.
+- NTUH Beihu Branch endoscopy AI voice-to-record system: led requirements, turning clinical needs into specs and tasks with clinicians, data analysts and engineers; live within one month of intake, report time −60%, about 20% of physicians' day saved.
 - Leading a team of four engineers with agile and spec-first practices: re-split and re-prioritized a stalled backlog so two major features passed acceptance within two weeks.
 - Built aic-fe-infra, shared dev infrastructure for all frontend projects: unified AI agent rules and skills keep output consistent across projects for Claude Code, Codex and Copilot; PR checks and Dependabot upgrades are likewise changed in one place and rolled out by a version bump.
 - Leading the frontend modernization of MedAssist Hub (醫點家), a national-award-winning Django platform, building with Vue 3 and starting with a file explorer for AI-parsed results; built its related clinical data collection platform with Nuxt, and a Web Components library shared across projects via CDN.
-- Extending into full-stack work with AI-assisted development: develop backend APIs with NestJS and Java, deploy and operate services on Kubernetes, and manage IAM; compile Azure usage and cost breakdowns into a cloud cost report for the chairman, with cost-reduction proposals.
+- Extending into full-stack work with AI-assisted development: develop backend APIs with NestJS and Java, deploy and operate services on K8s, and manage IAM; compile Azure usage and cost breakdowns into a cloud cost report for the chairman, with cost-reduction proposals.
 
 #### Resume only {#details}
 
@@ -123,7 +123,7 @@ Looking back on my path from a cross-disciplinary background to tech lead, I bel
 
 ### Backend and deployment {#backend}
 
-- Items：NestJS, Java, Node.js, Kubernetes, Azure, IAM
+- Items：NestJS, Java, Node.js, K8s, Azure, IAM
 
 ### Quality and performance {#quality}
 

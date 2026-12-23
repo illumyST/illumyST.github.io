@@ -37,11 +37,11 @@
         "id": "endoscopy",
         "tags": [
           "Medical AI",
-          "TPM",
+          "Requirements",
           "Vue 3"
         ],
         "title": "Turning what physicians asked for into a system live within a month.",
-        "desc": "As TPM, translated clinical needs into specs with clinicians, data analysts and engineers. Report time down 60%; physicians save about 20% of their day."
+        "desc": "Led requirements, translating clinical needs into specs with clinicians, data analysts and engineers. Report time down 60%; physicians save about 20% of their day."
       },
       {
         "id": "harness",
